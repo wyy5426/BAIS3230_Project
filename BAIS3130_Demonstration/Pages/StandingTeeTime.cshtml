@@ -1,0 +1,122 @@
+﻿@page
+@model BAIS3130_Demonstration.Pages.StandingTeeTimeModel
+@{
+    ViewData["Title"] = "StandingTeeTime";
+}
+
+@section scriptContent {
+    <style>
+        .standing-tee-time {
+            padding: 20px;
+            background-color: white;
+            max-width: 800px;
+            margin: 20px auto;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            border-radius: 8px;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            align-items: center;
+        }
+
+        label {
+            font-weight: bold;
+            color: #005f73;
+        }
+
+        input[type="text"],
+        input[type="date"],
+        input[type="time"],
+        select {
+            flex: 1;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+
+        .submit-button {
+            padding: 10px 20px;
+            background-color: #0a9396;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+
+        .submit-button:hover {
+            background-color: #005f73;
+        }
+
+        .result-message {
+            color:darkred;
+            text-align:center;
+        }
+    </style>
+}
+<div id="result-message" class="result-message">
+    @if (Model.message != null)
+    {
+        @Model.message
+    }
+</div>
+<section class="standing-tee-time">
+    <form method="post">
+        <div class="form-group">
+            <label for="MemberID">Shareholder Member Number: </label>
+            <input type="text" id="MemberID" name="MemberID" placeholder="Shareholder Member Number" required>
+            <label for="ShareHolderName">Name: </label>
+            <input type="text" id="ShareHolderName" name="ShareHolderName" placeholder="Shareholder Name" required>
+        </div>
+        <div class="form-group">
+            <label for="MemberNumber1">Member Number: </label>
+            <input type="text" id="MemberNumber1" name="MemberNumber1" placeholder="Member Number 1" required>
+            <label for="MemberName1">Name: </label>
+            <input type="text" id="MemberName1" name="MemberName1" placeholder="Member Name 1" required>
+        </div>
+        <div class="form-group">
+            <label for="MemberNumber2">Member Number: </label>
+            <input type="text" id="MemberNumber2" name="MemberNumber2" placeholder="Member Number 2" required>
+            <label for="MemberName2">Name: </label>
+            <input type="text" id="MemberName2" name="MemberName2" placeholder="Member Name 2" required>
+        </div>
+        <div class="form-group">
+            <label for="MemberNumber3">Member Number: </label>
+            <input type="text" id="MemberNumber3" name="MemberNumber3" placeholder="Member Number 3" required>
+            <label for="MemberName3">Name: </label>
+            <input type="text" id="MemberName3" name="MemberName3" placeholder="Member Name 3" required>
+        </div>
+        <div class="form-group">
+            <label for="RequestedDayOfWeek">Requested Day of Week</label>
+            <select id="RequestedDayOfWeek" name="RequestedDayOfWeek" required>
+                <option value="">Select a Day</option>
+                <option value="Monday">Monday</option>
+                <option value="Tuesday">Tuesday</option>
+                <option value="Wednesday">Wednesday</option>
+                <option value="Thursday">Thursday</option>
+                <option value="Friday">Friday</option>
+                <option value="Saturday">Saturday</option>
+                <option value="Sunday">Sunday</option>
+            </select>
+        </div>
+        <div class="form-group">
+            <label for="RequestedTeeTime">Requested Tee Time (+- 30 min)</label>
+            <input type="time" id="RequestedTeeTime" name="RequestedTeeTime" required>
+        </div>
+        <div class="form-group">
+            <label for="RequestedStartDate">Requested Start Date</label>
+            <input type="date" id="RequestedStartDate" name="RequestedStartDate" required>
+        </div>
+        <div class="form-group">
+            <label for="RequestedEndDate">Requested End Date</label>
+            <input type="date" id="RequestedEndDate" name="RequestedEndDate" required>
+        </div>
+        <div class="form-group">
+            <button type="submit" class="submit-button" value="Submit">Submit Request</button>
+        </div>
+    </form>
+</section>

@@ -1,0 +1,28 @@
+﻿<Project>
+  <ItemGroup>
+    <StaticWebAssetEndpoint Include="_content/BAIS3130_Demonstration/css/Style.css">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\css\Style.css'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-QA4QOO6mfawi44JwUizaTFJS2FEhVn9bTxHcFDV7aFE="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"2440"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u0022QA4QOO6mfawi44JwUizaTFJS2FEhVn9bTxHcFDV7aFE=\u0022"},{"Name":"Last-Modified","Value":"Mon, 24 Mar 2025 19:57:58 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/BAIS3130_Demonstration/css/Style.oya7fn3yks.css">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\css\Style.css'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"oya7fn3yks"},{"Name":"integrity","Value":"sha256-QA4QOO6mfawi44JwUizaTFJS2FEhVn9bTxHcFDV7aFE="},{"Name":"label","Value":"_content/BAIS3130_Demonstration/css/Style.css"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"2440"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u0022QA4QOO6mfawi44JwUizaTFJS2FEhVn9bTxHcFDV7aFE=\u0022"},{"Name":"Last-Modified","Value":"Mon, 24 Mar 2025 19:57:58 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/BAIS3130_Demonstration/images/logo.mpxwyr3jh2.png">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\logo.png'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"mpxwyr3jh2"},{"Name":"integrity","Value":"sha256-Vu\u002Bs58Waok3U33tHDeMYebrakAD89yHb1lk\u002Bek/nf\u002Bg="},{"Name":"label","Value":"_content/BAIS3130_Demonstration/images/logo.png"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"131078"},{"Name":"Content-Type","Value":"image/png"},{"Name":"ETag","Value":"\u0022Vu\u002Bs58Waok3U33tHDeMYebrakAD89yHb1lk\u002Bek/nf\u002Bg=\u0022"},{"Name":"Last-Modified","Value":"Wed, 04 Dec 2024 03:36:41 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/BAIS3130_Demonstration/images/logo.png">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\logo.png'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-Vu\u002Bs58Waok3U33tHDeMYebrakAD89yHb1lk\u002Bek/nf\u002Bg="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"131078"},{"Name":"Content-Type","Value":"image/png"},{"Name":"ETag","Value":"\u0022Vu\u002Bs58Waok3U33tHDeMYebrakAD89yHb1lk\u002Bek/nf\u002Bg=\u0022"},{"Name":"Last-Modified","Value":"Wed, 04 Dec 2024 03:36:41 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+  </ItemGroup>
+</Project>

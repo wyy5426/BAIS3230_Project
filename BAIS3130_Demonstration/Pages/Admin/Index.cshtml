@@ -1,0 +1,38 @@
+﻿@page
+@model BAIS3130_Demonstration.Pages.Admin.IndexModel
+@{
+    ViewData["Title"] = "UserInfo";
+}
+@section scriptContent {
+    <style>
+        .text-center {
+            text-align:center;
+        }
+    </style>
+}
+<div class="text-center">
+    <br />
+    <h1 class="display-4">Hello @Model.User.Identity.Name, welcome back to Club BAIST</h1>
+    <br /><br /><br /><br />
+
+    <p>Your current role is: @User.Claims?.FirstOrDefault(x => x.Type == System.Security.Claims.ClaimTypes.Role)?.Value</p>
+    <br />
+
+    @if (Model.MemberInfo != null)
+    {
+        <p>Your current membership level is: @Model.MemberLevel</p>
+        <br />
+        <p><strong>Email:</strong> @Model.MemberInfo.Email</p>
+        <p><strong>Phone Number:</strong> @Model.MemberInfo.PhoneNumber</p>
+        <p><strong>Date of Birth:</strong> @Model.MemberInfo.DateOfBirth?.ToShortDateString()</p>
+        <p><strong>Address:</strong> @Model.MemberInfo.Address</p>
+        <p><strong>Membership Status:</strong> @Model.MemberInfo.MembershipStatus</p>
+    }
+    else
+    {
+        <p><strong>Email:</strong> @User.Claims?.FirstOrDefault(x => x.Type == System.Security.Claims.ClaimTypes.Email)?.Value</p>
+        <p><em>You are not currently linked to a Club BAIST member profile.</em></p>
+    }
+</div>
+
+

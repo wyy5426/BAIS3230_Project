@@ -1,0 +1,134 @@
+﻿/* General Styling */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f0f0f0;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* Header Styling */
+header {
+    background-color: #005f73;
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+}
+
+.header-content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.logo {
+    height: 50px;
+    margin-right: 15px;
+}
+
+h1 {
+    margin: 0;
+    font-size: 1.8em;
+}
+
+/* Navigation Styling */
+nav.navbar {
+    background-color: #0a9396;
+    padding: 10px 20px;
+}
+
+.navbar ul {
+    list-style-type: none;
+    display: flex;
+    justify-content: center;
+}
+
+    .navbar ul li {
+        display: inline;
+    }
+
+        .navbar ul li a {
+            color: white;
+            text-decoration: none;
+            padding: 8px 16px;
+            font-weight: bold;
+            transition: background-color 0.3s;
+        }
+
+            .navbar ul li a:hover {
+                background-color: #555;
+                border-radius: 5px;
+            }
+
+/* Main Content Styling */
+main.main {
+    padding: 20px;
+    background-color: white;
+    max-width:1200px;
+    width: 80%;
+    margin: 20px auto;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    flex: 1;
+}
+
+/* Footer Styling */
+footer {
+    background-color: #005f73;
+    color: white;
+    padding: 10px 0;
+    text-align: center;
+    margin-top: 20px;
+}
+
+.footer-content {
+    max-width: 800px;
+    margin: 0 auto;
+    font-size: 0.9em;
+}
+
+    .footer-content a {
+        color: #94d2bd;
+        text-decoration: none;
+        margin: 0 5px;
+        transition: color 0.3s;
+    }
+
+        .footer-content a:hover {
+            color: #e9d8a6;
+        }
+
+.confirmation-message {
+    background-color: #d8f3dc;
+    color: #2d6a4f;
+    border: 1px solid #95d5b2;
+    padding: 10px;
+    margin-bottom: 20px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+/* Responsive Design */
+@media (max-width: 768px) {
+    .header-content {
+        flex-direction: column;
+    }
+
+    .logo {
+        margin-bottom: 10px;
+    }
+
+    nav.navbar ul {
+        flex-direction: column;
+    }
+
+        nav.navbar ul li {
+            margin: 10px 0;
+        }
+
+    main.main {
+        width: 100%;
+        padding: 15px;
+    }
+}
+

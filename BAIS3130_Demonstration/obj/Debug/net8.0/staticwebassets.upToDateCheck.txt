@@ -1,0 +1,2 @@
+wwwroot\css\Style.css
+wwwroot\images\logo.png

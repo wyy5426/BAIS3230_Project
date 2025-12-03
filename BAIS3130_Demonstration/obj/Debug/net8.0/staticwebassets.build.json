@@ -1,0 +1,228 @@
+{
+  "Version": 1,
+  "Hash": "MBkhIZBnv+eRO+8acEsRlLyrMF6R5pNh89a1PFzXLF0=",
+  "Source": "BAIS3130_Demonstration",
+  "BasePath": "_content/BAIS3130_Demonstration",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "BAIS3130_Demonstration\\wwwroot",
+      "Source": "BAIS3130_Demonstration",
+      "ContentRoot": "C:\\Users\\nomoo\\OneDrive\\Onedrive\\BAIST\\BAIS3230 - Software Engineering II Product Development and Release Concepts\\BAIS3130_Demonstration\\wwwroot\\",
+      "BasePath": "_content/BAIS3130_Demonstration",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "C:\\Users\\nomoo\\OneDrive\\Onedrive\\BAIST\\BAIS3230 - Software Engineering II Product Development and Release Concepts\\BAIS3130_Demonstration\\wwwroot\\css\\Style.css",
+      "SourceId": "BAIS3130_Demonstration",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\nomoo\\OneDrive\\Onedrive\\BAIST\\BAIS3230 - Software Engineering II Product Development and Release Concepts\\BAIS3130_Demonstration\\wwwroot\\",
+      "BasePath": "_content/BAIS3130_Demonstration",
+      "RelativePath": "css/Style#[.{fingerprint}]?.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "oya7fn3yks",
+      "Integrity": "QA4QOO6mfawi44JwUizaTFJS2FEhVn9bTxHcFDV7aFE=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\css\\Style.css"
+    },
+    {
+      "Identity": "C:\\Users\\nomoo\\OneDrive\\Onedrive\\BAIST\\BAIS3230 - Software Engineering II Product Development and Release Concepts\\BAIS3130_Demonstration\\wwwroot\\images\\logo.png",
+      "SourceId": "BAIS3130_Demonstration",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\nomoo\\OneDrive\\Onedrive\\BAIST\\BAIS3230 - Software Engineering II Product Development and Release Concepts\\BAIS3130_Demonstration\\wwwroot\\",
+      "BasePath": "_content/BAIS3130_Demonstration",
+      "RelativePath": "images/logo#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "mpxwyr3jh2",
+      "Integrity": "Vu+s58Waok3U33tHDeMYebrakAD89yHb1lk+ek/nf+g=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\images\\logo.png"
+    }
+  ],
+  "Endpoints": [
+    {
+      "Route": "css/Style.css",
+      "AssetFile": "C:\\Users\\nomoo\\OneDrive\\Onedrive\\BAIST\\BAIS3230 - Software Engineering II Product Development and Release Concepts\\BAIS3130_Demonstration\\wwwroot\\css\\Style.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2440"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"QA4QOO6mfawi44JwUizaTFJS2FEhVn9bTxHcFDV7aFE=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 24 Mar 2025 19:57:58 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-QA4QOO6mfawi44JwUizaTFJS2FEhVn9bTxHcFDV7aFE="
+        }
+      ]
+    },
+    {
+      "Route": "css/Style.oya7fn3yks.css",
+      "AssetFile": "C:\\Users\\nomoo\\OneDrive\\Onedrive\\BAIST\\BAIS3230 - Software Engineering II Product Development and Release Concepts\\BAIS3130_Demonstration\\wwwroot\\css\\Style.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2440"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"QA4QOO6mfawi44JwUizaTFJS2FEhVn9bTxHcFDV7aFE=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 24 Mar 2025 19:57:58 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "oya7fn3yks"
+        },
+        {
+          "Name": "label",
+          "Value": "css/Style.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-QA4QOO6mfawi44JwUizaTFJS2FEhVn9bTxHcFDV7aFE="
+        }
+      ]
+    },
+    {
+      "Route": "images/logo.mpxwyr3jh2.png",
+      "AssetFile": "C:\\Users\\nomoo\\OneDrive\\Onedrive\\BAIST\\BAIS3230 - Software Engineering II Product Development and Release Concepts\\BAIS3130_Demonstration\\wwwroot\\images\\logo.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "131078"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Vu+s58Waok3U33tHDeMYebrakAD89yHb1lk+ek/nf+g=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 04 Dec 2024 03:36:41 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "mpxwyr3jh2"
+        },
+        {
+          "Name": "label",
+          "Value": "images/logo.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-Vu+s58Waok3U33tHDeMYebrakAD89yHb1lk+ek/nf+g="
+        }
+      ]
+    },
+    {
+      "Route": "images/logo.png",
+      "AssetFile": "C:\\Users\\nomoo\\OneDrive\\Onedrive\\BAIST\\BAIS3230 - Software Engineering II Product Development and Release Concepts\\BAIS3130_Demonstration\\wwwroot\\images\\logo.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "131078"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Vu+s58Waok3U33tHDeMYebrakAD89yHb1lk+ek/nf+g=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 04 Dec 2024 03:36:41 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-Vu+s58Waok3U33tHDeMYebrakAD89yHb1lk+ek/nf+g="
+        }
+      ]
+    }
+  ]
+}

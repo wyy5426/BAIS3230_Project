@@ -1,0 +1,131 @@
+﻿@page
+@model BAIS3130_Demonstration.Pages.ReviewMembershipApplicationsModel
+@{
+    ViewData["Title"] = "Review Membership Applications";
+}
+
+<h2>Review Membership Applications</h2>
+
+@if (Model.Applications != null && Model.Applications.Any())
+{
+    var pendingApps = Model.Applications.Where(a => a.Status == "Pending").ToList();
+    var reviewedApps = Model.Applications.Where(a => a.Status != "Pending").ToList();
+
+    <h3>Pending Applications</h3>
+    @if (pendingApps.Any())
+    {
+        <table class="review-table">
+            <thead>
+                <tr>
+                    <th>Application ID</th>
+                    <th>Applicant Name</th>
+                    <th>Application Date</th>
+                    <th>Approved By</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var app in pendingApps)
+                {
+                    <tr>
+                        <td>@app.ApplicationID</td>
+                        <td>@app.FirstName @app.LastName</td>
+                        <td>@app.ApplicationDate.ToShortDateString()</td>
+                        <td>@(string.IsNullOrEmpty(app.ApprovedBy) ? "—" : app.ApprovedBy)</td>
+                        <td>
+                            <a asp-page="ReviewMembershipApplication" asp-route-id="@app.ApplicationID">View</a>
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    }
+    else
+    {
+        <p>No pending applications.</p>
+    }
+
+    <h3>Reviewed Applications</h3>
+    @if (reviewedApps.Any())
+    {
+        <table class="review-table">
+            <thead>
+                <tr>
+                    <th>Application ID</th>
+                    <th>Applicant Name</th>
+                    <th>Application Date</th>
+                    <th>Approved By</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var app in reviewedApps)
+                {
+                    <tr>
+                        <td>@app.ApplicationID</td>
+                        <td>@app.FirstName @app.LastName</td>
+                        <td>@app.ApplicationDate.ToShortDateString()</td>
+                        <td>@(string.IsNullOrEmpty(app.ApprovedBy) ? "—" : app.ApprovedBy)</td>
+                        <td>
+                            <a asp-page="ReviewMembershipApplication" asp-route-id="@app.ApplicationID">View</a>
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    }
+    else
+    {
+        <p>No reviewed applications.</p>
+    }
+}
+else
+{
+    <p>No membership applications found.</p>
+}
+
+
+@section scriptContent {
+    <style>
+        .review-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+            background-color: #fff;
+            box-shadow: 0 0 8px rgba(0, 0, 0, 0.05);
+            font-size: 0.95em;
+        }
+
+            .review-table th,
+            .review-table td {
+                border: 1px solid #ccc;
+                padding: 10px 12px;
+                text-align: center;
+            }
+
+            .review-table th {
+                background-color: #005f73;
+                color: white;
+                font-weight: bold;
+            }
+
+            .review-table td {
+                color: #333;
+            }
+
+            .review-table a {
+                background-color: #0a9396;
+                color: white;
+                padding: 6px 12px;
+                border-radius: 4px;
+                text-decoration: none;
+                font-weight: bold;
+                transition: background-color 0.2s;
+            }
+
+                .review-table a:hover {
+                    background-color: #007f7c;
+                }
+
+    </style>
+}

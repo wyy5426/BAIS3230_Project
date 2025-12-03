@@ -1,0 +1,821 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\BAIST\\BAIS3230 - Software Engineering II Product Development and Release Concepts\\BAIS3130_Demonstration\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D2D38368-A45A-4D42-83AD-28909BD6E713}|BAIS3130_Demonstration.csproj|e:\\baist\\bais3230 - software engineering ii product development and release concepts\\bais3130_demonstration\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D2D38368-A45A-4D42-83AD-28909BD6E713}|BAIS3130_Demonstration.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2D38368-A45A-4D42-83AD-28909BD6E713}|BAIS3130_Demonstration.csproj|e:\\baist\\bais3230 - software engineering ii product development and release concepts\\bais3130_demonstration\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2D38368-A45A-4D42-83AD-28909BD6E713}|BAIS3130_Demonstration.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2D38368-A45A-4D42-83AD-28909BD6E713}|BAIS3130_Demonstration.csproj|e:\\baist\\bais3230 - software engineering ii product development and release concepts\\bais3130_demonstration\\pages\\cancelstandingteetimerequest.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D2D38368-A45A-4D42-83AD-28909BD6E713}|BAIS3130_Demonstration.csproj|solutionrelative:pages\\cancelstandingteetimerequest.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2D38368-A45A-4D42-83AD-28909BD6E713}|BAIS3130_Demonstration.csproj|e:\\baist\\bais3230 - software engineering ii product development and release concepts\\bais3130_demonstration\\pages\\bookteetime.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D2D38368-A45A-4D42-83AD-28909BD6E713}|BAIS3130_Demonstration.csproj|solutionrelative:pages\\bookteetime.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2D38368-A45A-4D42-83AD-28909BD6E713}|BAIS3130_Demonstration.csproj|e:\\baist\\bais3230 - software engineering ii product development and release concepts\\bais3130_demonstration\\pages\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D2D38368-A45A-4D42-83AD-28909BD6E713}|BAIS3130_Demonstration.csproj|solutionrelative:pages\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2D38368-A45A-4D42-83AD-28909BD6E713}|BAIS3130_Demonstration.csproj|e:\\baist\\bais3230 - software engineering ii product development and release concepts\\bais3130_demonstration\\pages\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D2D38368-A45A-4D42-83AD-28909BD6E713}|BAIS3130_Demonstration.csproj|solutionrelative:pages\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2D38368-A45A-4D42-83AD-28909BD6E713}|BAIS3130_Demonstration.csproj|e:\\baist\\bais3230 - software engineering ii product development and release concepts\\bais3130_demonstration\\pages\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D2D38368-A45A-4D42-83AD-28909BD6E713}|BAIS3130_Demonstration.csproj|solutionrelative:pages\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2D38368-A45A-4D42-83AD-28909BD6E713}|BAIS3130_Demonstration.csproj|e:\\baist\\bais3230 - software engineering ii product development and release concepts\\bais3130_demonstration\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D2D38368-A45A-4D42-83AD-28909BD6E713}|BAIS3130_Demonstration.csproj|solutionrelative:pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2D38368-A45A-4D42-83AD-28909BD6E713}|BAIS3130_Demonstration.csproj|e:\\baist\\bais3230 - software engineering ii product development and release concepts\\bais3130_demonstration\\pages\\admin\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D2D38368-A45A-4D42-83AD-28909BD6E713}|BAIS3130_Demonstration.csproj|solutionrelative:pages\\admin\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2D38368-A45A-4D42-83AD-28909BD6E713}|BAIS3130_Demonstration.csproj|e:\\baist\\bais3230 - software engineering ii product development and release concepts\\bais3130_demonstration\\pages\\admin\\logout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D2D38368-A45A-4D42-83AD-28909BD6E713}|BAIS3130_Demonstration.csproj|solutionrelative:pages\\admin\\logout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2D38368-A45A-4D42-83AD-28909BD6E713}|BAIS3130_Demonstration.csproj|e:\\baist\\bais3230 - software engineering ii product development and release concepts\\bais3130_demonstration\\pages\\admin\\forbidden.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D2D38368-A45A-4D42-83AD-28909BD6E713}|BAIS3130_Demonstration.csproj|solutionrelative:pages\\admin\\forbidden.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2D38368-A45A-4D42-83AD-28909BD6E713}|BAIS3130_Demonstration.csproj|e:\\baist\\bais3230 - software engineering ii product development and release concepts\\bais3130_demonstration\\technicalservices\\users.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2D38368-A45A-4D42-83AD-28909BD6E713}|BAIS3130_Demonstration.csproj|solutionrelative:technicalservices\\users.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2D38368-A45A-4D42-83AD-28909BD6E713}|BAIS3130_Demonstration.csproj|e:\\baist\\bais3230 - software engineering ii product development and release concepts\\bais3130_demonstration\\technicalservices\\standingteetimerequests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2D38368-A45A-4D42-83AD-28909BD6E713}|BAIS3130_Demonstration.csproj|solutionrelative:technicalservices\\standingteetimerequests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2D38368-A45A-4D42-83AD-28909BD6E713}|BAIS3130_Demonstration.csproj|e:\\baist\\bais3230 - software engineering ii product development and release concepts\\bais3130_demonstration\\technicalservices\\reservations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2D38368-A45A-4D42-83AD-28909BD6E713}|BAIS3130_Demonstration.csproj|solutionrelative:technicalservices\\reservations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2D38368-A45A-4D42-83AD-28909BD6E713}|BAIS3130_Demonstration.csproj|e:\\baist\\bais3230 - software engineering ii product development and release concepts\\bais3130_demonstration\\technicalservices\\playerscores.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2D38368-A45A-4D42-83AD-28909BD6E713}|BAIS3130_Demonstration.csproj|solutionrelative:technicalservices\\playerscores.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2D38368-A45A-4D42-83AD-28909BD6E713}|BAIS3130_Demonstration.csproj|e:\\baist\\bais3230 - software engineering ii product development and release concepts\\bais3130_demonstration\\technicalservices\\membershipapplications.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2D38368-A45A-4D42-83AD-28909BD6E713}|BAIS3130_Demonstration.csproj|solutionrelative:technicalservices\\membershipapplications.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2D38368-A45A-4D42-83AD-28909BD6E713}|BAIS3130_Demonstration.csproj|e:\\baist\\bais3230 - software engineering ii product development and release concepts\\bais3130_demonstration\\technicalservices\\members.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2D38368-A45A-4D42-83AD-28909BD6E713}|BAIS3130_Demonstration.csproj|solutionrelative:technicalservices\\members.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2D38368-A45A-4D42-83AD-28909BD6E713}|BAIS3130_Demonstration.csproj|e:\\baist\\bais3230 - software engineering ii product development and release concepts\\bais3130_demonstration\\domain\\cbms.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2D38368-A45A-4D42-83AD-28909BD6E713}|BAIS3130_Demonstration.csproj|solutionrelative:domain\\cbms.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2D38368-A45A-4D42-83AD-28909BD6E713}|BAIS3130_Demonstration.csproj|e:\\baist\\bais3230 - software engineering ii product development and release concepts\\bais3130_demonstration\\pages\\recordplayerscore.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D2D38368-A45A-4D42-83AD-28909BD6E713}|BAIS3130_Demonstration.csproj|solutionrelative:pages\\recordplayerscore.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2D38368-A45A-4D42-83AD-28909BD6E713}|BAIS3130_Demonstration.csproj|e:\\baist\\bais3230 - software engineering ii product development and release concepts\\bais3130_demonstration\\domain\\member.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2D38368-A45A-4D42-83AD-28909BD6E713}|BAIS3130_Demonstration.csproj|solutionrelative:domain\\member.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2D38368-A45A-4D42-83AD-28909BD6E713}|BAIS3130_Demonstration.csproj|e:\\baist\\bais3230 - software engineering ii product development and release concepts\\bais3130_demonstration\\pages\\memberlist.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D2D38368-A45A-4D42-83AD-28909BD6E713}|BAIS3130_Demonstration.csproj|solutionrelative:pages\\memberlist.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2D38368-A45A-4D42-83AD-28909BD6E713}|BAIS3130_Demonstration.csproj|e:\\baist\\bais3230 - software engineering ii product development and release concepts\\bais3130_demonstration\\pages\\reviewmembershipapplications.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D2D38368-A45A-4D42-83AD-28909BD6E713}|BAIS3130_Demonstration.csproj|solutionrelative:pages\\reviewmembershipapplications.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2D38368-A45A-4D42-83AD-28909BD6E713}|BAIS3130_Demonstration.csproj|e:\\baist\\bais3230 - software engineering ii product development and release concepts\\bais3130_demonstration\\pages\\reviewmembershipapplication.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D2D38368-A45A-4D42-83AD-28909BD6E713}|BAIS3130_Demonstration.csproj|solutionrelative:pages\\reviewmembershipapplication.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2D38368-A45A-4D42-83AD-28909BD6E713}|BAIS3130_Demonstration.csproj|e:\\baist\\bais3230 - software engineering ii product development and release concepts\\bais3130_demonstration\\pages\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D2D38368-A45A-4D42-83AD-28909BD6E713}|BAIS3130_Demonstration.csproj|solutionrelative:pages\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2D38368-A45A-4D42-83AD-28909BD6E713}|BAIS3130_Demonstration.csproj|e:\\baist\\bais3230 - software engineering ii product development and release concepts\\bais3130_demonstration\\pages\\memberlist.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2D38368-A45A-4D42-83AD-28909BD6E713}|BAIS3130_Demonstration.csproj|solutionrelative:pages\\memberlist.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2D38368-A45A-4D42-83AD-28909BD6E713}|BAIS3130_Demonstration.csproj|e:\\baist\\bais3230 - software engineering ii product development and release concepts\\bais3130_demonstration\\pages\\recordmembershipapplication.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D2D38368-A45A-4D42-83AD-28909BD6E713}|BAIS3130_Demonstration.csproj|solutionrelative:pages\\recordmembershipapplication.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2D38368-A45A-4D42-83AD-28909BD6E713}|BAIS3130_Demonstration.csproj|e:\\baist\\bais3230 - software engineering ii product development and release concepts\\bais3130_demonstration\\pages\\admin\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2D38368-A45A-4D42-83AD-28909BD6E713}|BAIS3130_Demonstration.csproj|solutionrelative:pages\\admin\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2D38368-A45A-4D42-83AD-28909BD6E713}|BAIS3130_Demonstration.csproj|e:\\baist\\bais3230 - software engineering ii product development and release concepts\\bais3130_demonstration\\pages\\bookteetime.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2D38368-A45A-4D42-83AD-28909BD6E713}|BAIS3130_Demonstration.csproj|solutionrelative:pages\\bookteetime.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2D38368-A45A-4D42-83AD-28909BD6E713}|BAIS3130_Demonstration.csproj|e:\\baist\\bais3230 - software engineering ii product development and release concepts\\bais3130_demonstration\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D2D38368-A45A-4D42-83AD-28909BD6E713}|BAIS3130_Demonstration.csproj|solutionrelative:pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2D38368-A45A-4D42-83AD-28909BD6E713}|BAIS3130_Demonstration.csproj|e:\\baist\\bais3230 - software engineering ii product development and release concepts\\bais3130_demonstration\\domain\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2D38368-A45A-4D42-83AD-28909BD6E713}|BAIS3130_Demonstration.csproj|solutionrelative:domain\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2D38368-A45A-4D42-83AD-28909BD6E713}|BAIS3130_Demonstration.csproj|e:\\baist\\bais3230 - software engineering ii product development and release concepts\\bais3130_demonstration\\pages\\standingteetime.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D2D38368-A45A-4D42-83AD-28909BD6E713}|BAIS3130_Demonstration.csproj|solutionrelative:pages\\standingteetime.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2D38368-A45A-4D42-83AD-28909BD6E713}|BAIS3130_Demonstration.csproj|e:\\baist\\bais3230 - software engineering ii product development and release concepts\\bais3130_demonstration\\pages\\managebookings.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D2D38368-A45A-4D42-83AD-28909BD6E713}|BAIS3130_Demonstration.csproj|solutionrelative:pages\\managebookings.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2D38368-A45A-4D42-83AD-28909BD6E713}|BAIS3130_Demonstration.csproj|e:\\baist\\bais3230 - software engineering ii product development and release concepts\\bais3130_demonstration\\pages\\cancelstandingteetimerequest.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2D38368-A45A-4D42-83AD-28909BD6E713}|BAIS3130_Demonstration.csproj|solutionrelative:pages\\cancelstandingteetimerequest.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2D38368-A45A-4D42-83AD-28909BD6E713}|BAIS3130_Demonstration.csproj|e:\\baist\\bais3230 - software engineering ii product development and release concepts\\bais3130_demonstration\\pages\\reviewmembershipapplication.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2D38368-A45A-4D42-83AD-28909BD6E713}|BAIS3130_Demonstration.csproj|solutionrelative:pages\\reviewmembershipapplication.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2D38368-A45A-4D42-83AD-28909BD6E713}|BAIS3130_Demonstration.csproj|e:\\baist\\bais3230 - software engineering ii product development and release concepts\\bais3130_demonstration\\domain\\standingteetimerequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2D38368-A45A-4D42-83AD-28909BD6E713}|BAIS3130_Demonstration.csproj|solutionrelative:domain\\standingteetimerequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2D38368-A45A-4D42-83AD-28909BD6E713}|BAIS3130_Demonstration.csproj|e:\\baist\\bais3230 - software engineering ii product development and release concepts\\bais3130_demonstration\\pages\\register.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2D38368-A45A-4D42-83AD-28909BD6E713}|BAIS3130_Demonstration.csproj|solutionrelative:pages\\register.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2D38368-A45A-4D42-83AD-28909BD6E713}|BAIS3130_Demonstration.csproj|e:\\baist\\bais3230 - software engineering ii product development and release concepts\\bais3130_demonstration\\pages\\login.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2D38368-A45A-4D42-83AD-28909BD6E713}|BAIS3130_Demonstration.csproj|solutionrelative:pages\\login.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2D38368-A45A-4D42-83AD-28909BD6E713}|BAIS3130_Demonstration.csproj|e:\\baist\\bais3230 - software engineering ii product development and release concepts\\bais3130_demonstration\\domain\\securitymanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2D38368-A45A-4D42-83AD-28909BD6E713}|BAIS3130_Demonstration.csproj|solutionrelative:domain\\securitymanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2D38368-A45A-4D42-83AD-28909BD6E713}|BAIS3130_Demonstration.csproj|e:\\baist\\bais3230 - software engineering ii product development and release concepts\\bais3130_demonstration\\pages\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D2D38368-A45A-4D42-83AD-28909BD6E713}|BAIS3130_Demonstration.csproj|solutionrelative:pages\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2D38368-A45A-4D42-83AD-28909BD6E713}|BAIS3130_Demonstration.csproj|e:\\baist\\bais3230 - software engineering ii product development and release concepts\\bais3130_demonstration\\pages\\recordmembershipapplication.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2D38368-A45A-4D42-83AD-28909BD6E713}|BAIS3130_Demonstration.csproj|solutionrelative:pages\\recordmembershipapplication.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2D38368-A45A-4D42-83AD-28909BD6E713}|BAIS3130_Demonstration.csproj|e:\\baist\\bais3230 - software engineering ii product development and release concepts\\bais3130_demonstration\\pages\\reviewmembershipapplications.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2D38368-A45A-4D42-83AD-28909BD6E713}|BAIS3130_Demonstration.csproj|solutionrelative:pages\\reviewmembershipapplications.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2D38368-A45A-4D42-83AD-28909BD6E713}|BAIS3130_Demonstration.csproj|e:\\baist\\bais3230 - software engineering ii product development and release concepts\\bais3130_demonstration\\pages\\recordplayerscore.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2D38368-A45A-4D42-83AD-28909BD6E713}|BAIS3130_Demonstration.csproj|solutionrelative:pages\\recordplayerscore.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2D38368-A45A-4D42-83AD-28909BD6E713}|BAIS3130_Demonstration.csproj|e:\\baist\\bais3230 - software engineering ii product development and release concepts\\bais3130_demonstration\\domain\\membershipapplication.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2D38368-A45A-4D42-83AD-28909BD6E713}|BAIS3130_Demonstration.csproj|solutionrelative:domain\\membershipapplication.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2D38368-A45A-4D42-83AD-28909BD6E713}|BAIS3130_Demonstration.csproj|e:\\baist\\bais3230 - software engineering ii product development and release concepts\\bais3130_demonstration\\wwwroot\\css\\style.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{D2D38368-A45A-4D42-83AD-28909BD6E713}|BAIS3130_Demonstration.csproj|solutionrelative:wwwroot\\css\\style.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2D38368-A45A-4D42-83AD-28909BD6E713}|BAIS3130_Demonstration.csproj|e:\\baist\\bais3230 - software engineering ii product development and release concepts\\bais3130_demonstration\\pages\\standingteetime.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2D38368-A45A-4D42-83AD-28909BD6E713}|BAIS3130_Demonstration.csproj|solutionrelative:pages\\standingteetime.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2D38368-A45A-4D42-83AD-28909BD6E713}|BAIS3130_Demonstration.csproj|e:\\baist\\bais3230 - software engineering ii product development and release concepts\\bais3130_demonstration\\domain\\playerscore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2D38368-A45A-4D42-83AD-28909BD6E713}|BAIS3130_Demonstration.csproj|solutionrelative:domain\\playerscore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2D38368-A45A-4D42-83AD-28909BD6E713}|BAIS3130_Demonstration.csproj|e:\\baist\\bais3230 - software engineering ii product development and release concepts\\bais3130_demonstration\\pages\\managebookings.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2D38368-A45A-4D42-83AD-28909BD6E713}|BAIS3130_Demonstration.csproj|solutionrelative:pages\\managebookings.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2D38368-A45A-4D42-83AD-28909BD6E713}|BAIS3130_Demonstration.csproj|e:\\baist\\bais3230 - software engineering ii product development and release concepts\\bais3130_demonstration\\domain\\timeslot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2D38368-A45A-4D42-83AD-28909BD6E713}|BAIS3130_Demonstration.csproj|solutionrelative:domain\\timeslot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2D38368-A45A-4D42-83AD-28909BD6E713}|BAIS3130_Demonstration.csproj|e:\\baist\\bais3230 - software engineering ii product development and release concepts\\bais3130_demonstration\\domain\\reservation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2D38368-A45A-4D42-83AD-28909BD6E713}|BAIS3130_Demonstration.csproj|solutionrelative:domain\\reservation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "_ValidationScriptsPartial.cshtml",
+              "DocumentMoniker": "E:\\BAIST\\BAIS3230 - Software Engineering II Product Development and Release Concepts\\BAIS3130_Demonstration\\Pages\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ToolTip": "E:\\BAIST\\BAIS3230 - Software Engineering II Product Development and Release Concepts\\BAIS3130_Demonstration\\Pages\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeToolTip": "Pages\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-24T04:26:31.092Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "E:\\BAIST\\BAIS3230 - Software Engineering II Product Development and Release Concepts\\BAIS3130_Demonstration\\Pages\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "Pages\\_ViewImports.cshtml",
+              "ToolTip": "E:\\BAIST\\BAIS3230 - Software Engineering II Product Development and Release Concepts\\BAIS3130_Demonstration\\Pages\\_ViewImports.cshtml",
+              "RelativeToolTip": "Pages\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-12-09T00:37:04.275Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "E:\\BAIST\\BAIS3230 - Software Engineering II Product Development and Release Concepts\\BAIS3130_Demonstration\\Pages\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "Pages\\_ViewStart.cshtml",
+              "ToolTip": "E:\\BAIST\\BAIS3230 - Software Engineering II Product Development and Release Concepts\\BAIS3130_Demonstration\\Pages\\_ViewStart.cshtml",
+              "RelativeToolTip": "Pages\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-12-06T04:43:11.442Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BookTeeTime.cshtml",
+              "DocumentMoniker": "E:\\BAIST\\BAIS3230 - Software Engineering II Product Development and Release Concepts\\BAIS3130_Demonstration\\Pages\\BookTeeTime.cshtml",
+              "RelativeDocumentMoniker": "Pages\\BookTeeTime.cshtml",
+              "ToolTip": "E:\\BAIST\\BAIS3230 - Software Engineering II Product Development and Release Concepts\\BAIS3130_Demonstration\\Pages\\BookTeeTime.cshtml",
+              "RelativeToolTip": "Pages\\BookTeeTime.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-12-05T05:53:47.891Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CancelStandingTeeTimeRequest.cshtml",
+              "DocumentMoniker": "E:\\BAIST\\BAIS3230 - Software Engineering II Product Development and Release Concepts\\BAIS3130_Demonstration\\Pages\\CancelStandingTeeTimeRequest.cshtml",
+              "RelativeDocumentMoniker": "Pages\\CancelStandingTeeTimeRequest.cshtml",
+              "ToolTip": "E:\\BAIST\\BAIS3230 - Software Engineering II Product Development and Release Concepts\\BAIS3130_Demonstration\\Pages\\CancelStandingTeeTimeRequest.cshtml",
+              "RelativeToolTip": "Pages\\CancelStandingTeeTimeRequest.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-24T22:08:30.685Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\BAIST\\BAIS3230 - Software Engineering II Product Development and Release Concepts\\BAIS3130_Demonstration\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "E:\\BAIST\\BAIS3230 - Software Engineering II Product Development and Release Concepts\\BAIS3130_Demonstration\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADEAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-08T23:39:24.602Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "E:\\BAIST\\BAIS3230 - Software Engineering II Product Development and Release Concepts\\BAIS3130_Demonstration\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "E:\\BAIST\\BAIS3230 - Software Engineering II Product Development and Release Concepts\\BAIS3130_Demonstration\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAABbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2024-12-08T23:39:24.133Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "E:\\BAIST\\BAIS3230 - Software Engineering II Product Development and Release Concepts\\BAIS3130_Demonstration\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Shared\\_Layout.cshtml",
+              "ToolTip": "E:\\BAIST\\BAIS3230 - Software Engineering II Product Development and Release Concepts\\BAIS3130_Demonstration\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Pages\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAABAAAAAAAAAAAAAAACYAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-12-05T05:35:07.96Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\BAIST\\BAIS3230 - Software Engineering II Product Development and Release Concepts\\BAIS3130_Demonstration\\Pages\\Admin\\Index.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Admin\\Index.cshtml",
+              "ToolTip": "E:\\BAIST\\BAIS3230 - Software Engineering II Product Development and Release Concepts\\BAIS3130_Demonstration\\Pages\\Admin\\Index.cshtml",
+              "RelativeToolTip": "Pages\\Admin\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAB7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-12-08T22:01:02.418Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Logout.cshtml",
+              "DocumentMoniker": "E:\\BAIST\\BAIS3230 - Software Engineering II Product Development and Release Concepts\\BAIS3130_Demonstration\\Pages\\Admin\\Logout.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Admin\\Logout.cshtml",
+              "ToolTip": "E:\\BAIST\\BAIS3230 - Software Engineering II Product Development and Release Concepts\\BAIS3130_Demonstration\\Pages\\Admin\\Logout.cshtml",
+              "RelativeToolTip": "Pages\\Admin\\Logout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-07T22:08:43.874Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Forbidden.cshtml",
+              "DocumentMoniker": "E:\\BAIST\\BAIS3230 - Software Engineering II Product Development and Release Concepts\\BAIS3130_Demonstration\\Pages\\Admin\\Forbidden.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Admin\\Forbidden.cshtml",
+              "ToolTip": "E:\\BAIST\\BAIS3230 - Software Engineering II Product Development and Release Concepts\\BAIS3130_Demonstration\\Pages\\Admin\\Forbidden.cshtml",
+              "RelativeToolTip": "Pages\\Admin\\Forbidden.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-12-09T01:33:43.05Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Users.cs",
+              "DocumentMoniker": "E:\\BAIST\\BAIS3230 - Software Engineering II Product Development and Release Concepts\\BAIS3130_Demonstration\\TechnicalServices\\Users.cs",
+              "RelativeDocumentMoniker": "TechnicalServices\\Users.cs",
+              "ToolTip": "E:\\BAIST\\BAIS3230 - Software Engineering II Product Development and Release Concepts\\BAIS3130_Demonstration\\TechnicalServices\\Users.cs",
+              "RelativeToolTip": "TechnicalServices\\Users.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-08T21:04:03.629Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "StandingTeeTimeRequests.cs",
+              "DocumentMoniker": "E:\\BAIST\\BAIS3230 - Software Engineering II Product Development and Release Concepts\\BAIS3130_Demonstration\\TechnicalServices\\StandingTeeTimeRequests.cs",
+              "RelativeDocumentMoniker": "TechnicalServices\\StandingTeeTimeRequests.cs",
+              "ToolTip": "E:\\BAIST\\BAIS3230 - Software Engineering II Product Development and Release Concepts\\BAIS3130_Demonstration\\TechnicalServices\\StandingTeeTimeRequests.cs",
+              "RelativeToolTip": "TechnicalServices\\StandingTeeTimeRequests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwsAAACNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-05T04:43:58.04Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Reservations.cs",
+              "DocumentMoniker": "E:\\BAIST\\BAIS3230 - Software Engineering II Product Development and Release Concepts\\BAIS3130_Demonstration\\TechnicalServices\\Reservations.cs",
+              "RelativeDocumentMoniker": "TechnicalServices\\Reservations.cs",
+              "ToolTip": "E:\\BAIST\\BAIS3230 - Software Engineering II Product Development and Release Concepts\\BAIS3130_Demonstration\\TechnicalServices\\Reservations.cs",
+              "RelativeToolTip": "TechnicalServices\\Reservations.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAACNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-05T04:43:18.217Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "PlayerScores.cs",
+              "DocumentMoniker": "E:\\BAIST\\BAIS3230 - Software Engineering II Product Development and Release Concepts\\BAIS3130_Demonstration\\TechnicalServices\\PlayerScores.cs",
+              "RelativeDocumentMoniker": "TechnicalServices\\PlayerScores.cs",
+              "ToolTip": "E:\\BAIST\\BAIS3230 - Software Engineering II Product Development and Release Concepts\\BAIS3130_Demonstration\\TechnicalServices\\PlayerScores.cs",
+              "RelativeToolTip": "TechnicalServices\\PlayerScores.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAACNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-24T03:46:56.71Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "MembershipApplications.cs",
+              "DocumentMoniker": "E:\\BAIST\\BAIS3230 - Software Engineering II Product Development and Release Concepts\\BAIS3130_Demonstration\\TechnicalServices\\MembershipApplications.cs",
+              "RelativeDocumentMoniker": "TechnicalServices\\MembershipApplications.cs",
+              "ToolTip": "E:\\BAIST\\BAIS3230 - Software Engineering II Product Development and Release Concepts\\BAIS3130_Demonstration\\TechnicalServices\\MembershipApplications.cs",
+              "RelativeToolTip": "TechnicalServices\\MembershipApplications.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAACNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-24T19:26:38.289Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Members.cs",
+              "DocumentMoniker": "E:\\BAIST\\BAIS3230 - Software Engineering II Product Development and Release Concepts\\BAIS3130_Demonstration\\TechnicalServices\\Members.cs",
+              "RelativeDocumentMoniker": "TechnicalServices\\Members.cs",
+              "ToolTip": "E:\\BAIST\\BAIS3230 - Software Engineering II Product Development and Release Concepts\\BAIS3130_Demonstration\\TechnicalServices\\Members.cs",
+              "RelativeToolTip": "TechnicalServices\\Members.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAACNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-08T21:03:10.301Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "CBMS.cs",
+              "DocumentMoniker": "E:\\BAIST\\BAIS3230 - Software Engineering II Product Development and Release Concepts\\BAIS3130_Demonstration\\Domain\\CBMS.cs",
+              "RelativeDocumentMoniker": "Domain\\CBMS.cs",
+              "ToolTip": "E:\\BAIST\\BAIS3230 - Software Engineering II Product Development and Release Concepts\\BAIS3130_Demonstration\\Domain\\CBMS.cs",
+              "RelativeToolTip": "Domain\\CBMS.cs",
+              "ViewState": "AgIAAHwAAAAAAAAAAAA7wJQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-05T04:43:22.404Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "RecordPlayerScore.cshtml",
+              "DocumentMoniker": "E:\\BAIST\\BAIS3230 - Software Engineering II Product Development and Release Concepts\\BAIS3130_Demonstration\\Pages\\RecordPlayerScore.cshtml",
+              "RelativeDocumentMoniker": "Pages\\RecordPlayerScore.cshtml",
+              "ToolTip": "E:\\BAIST\\BAIS3230 - Software Engineering II Product Development and Release Concepts\\BAIS3130_Demonstration\\Pages\\RecordPlayerScore.cshtml",
+              "RelativeToolTip": "Pages\\RecordPlayerScore.cshtml",
+              "ViewState": "AgIAAKwAAAAAAAAAAAAAAF4AAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-24T04:15:49.431Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "MemberList.cshtml.cs",
+              "DocumentMoniker": "E:\\BAIST\\BAIS3230 - Software Engineering II Product Development and Release Concepts\\BAIS3130_Demonstration\\Pages\\MemberList.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\MemberList.cshtml.cs",
+              "ToolTip": "E:\\BAIST\\BAIS3230 - Software Engineering II Product Development and Release Concepts\\BAIS3130_Demonstration\\Pages\\MemberList.cshtml.cs",
+              "RelativeToolTip": "Pages\\MemberList.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-07T22:13:49.514Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Member.cs",
+              "DocumentMoniker": "E:\\BAIST\\BAIS3230 - Software Engineering II Product Development and Release Concepts\\BAIS3130_Demonstration\\Domain\\Member.cs",
+              "RelativeDocumentMoniker": "Domain\\Member.cs",
+              "ToolTip": "E:\\BAIST\\BAIS3230 - Software Engineering II Product Development and Release Concepts\\BAIS3130_Demonstration\\Domain\\Member.cs",
+              "RelativeToolTip": "Domain\\Member.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAuwCUAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-06T04:56:25.291Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ReviewMembershipApplications.cshtml",
+              "DocumentMoniker": "E:\\BAIST\\BAIS3230 - Software Engineering II Product Development and Release Concepts\\BAIS3130_Demonstration\\Pages\\ReviewMembershipApplications.cshtml",
+              "RelativeDocumentMoniker": "Pages\\ReviewMembershipApplications.cshtml",
+              "ToolTip": "E:\\BAIST\\BAIS3230 - Software Engineering II Product Development and Release Concepts\\BAIS3130_Demonstration\\Pages\\ReviewMembershipApplications.cshtml",
+              "RelativeToolTip": "Pages\\ReviewMembershipApplications.cshtml",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAAAoAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-24T20:16:59.137Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ReviewMembershipApplication.cshtml",
+              "DocumentMoniker": "E:\\BAIST\\BAIS3230 - Software Engineering II Product Development and Release Concepts\\BAIS3130_Demonstration\\Pages\\ReviewMembershipApplication.cshtml",
+              "RelativeDocumentMoniker": "Pages\\ReviewMembershipApplication.cshtml",
+              "ToolTip": "E:\\BAIST\\BAIS3230 - Software Engineering II Product Development and Release Concepts\\BAIS3130_Demonstration\\Pages\\ReviewMembershipApplication.cshtml",
+              "RelativeToolTip": "Pages\\ReviewMembershipApplication.cshtml",
+              "ViewState": "AgIAADwAAAAAAAAAAAAAAEUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-24T20:19:16.231Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "E:\\BAIST\\BAIS3230 - Software Engineering II Product Development and Release Concepts\\BAIS3130_Demonstration\\Pages\\Login.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Login.cshtml",
+              "ToolTip": "E:\\BAIST\\BAIS3230 - Software Engineering II Product Development and Release Concepts\\BAIS3130_Demonstration\\Pages\\Login.cshtml",
+              "RelativeToolTip": "Pages\\Login.cshtml",
+              "ViewState": "AgIAADkAAAAAAAAAAAAAAEEAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-12-08T22:14:50.749Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "MemberList.cshtml",
+              "DocumentMoniker": "E:\\BAIST\\BAIS3230 - Software Engineering II Product Development and Release Concepts\\BAIS3130_Demonstration\\Pages\\MemberList.cshtml",
+              "RelativeDocumentMoniker": "Pages\\MemberList.cshtml",
+              "ToolTip": "E:\\BAIST\\BAIS3230 - Software Engineering II Product Development and Release Concepts\\BAIS3130_Demonstration\\Pages\\MemberList.cshtml",
+              "RelativeToolTip": "Pages\\MemberList.cshtml",
+              "ViewState": "AgIAABcAAAAAAAAAAAAMwCcAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-07T22:12:11.022Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "RecordMembershipApplication.cshtml",
+              "DocumentMoniker": "E:\\BAIST\\BAIS3230 - Software Engineering II Product Development and Release Concepts\\BAIS3130_Demonstration\\Pages\\RecordMembershipApplication.cshtml",
+              "RelativeDocumentMoniker": "Pages\\RecordMembershipApplication.cshtml",
+              "ToolTip": "E:\\BAIST\\BAIS3230 - Software Engineering II Product Development and Release Concepts\\BAIS3130_Demonstration\\Pages\\RecordMembershipApplication.cshtml",
+              "RelativeToolTip": "Pages\\RecordMembershipApplication.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-24T19:30:00.739Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "E:\\BAIST\\BAIS3230 - Software Engineering II Product Development and Release Concepts\\BAIS3130_Demonstration\\Pages\\Admin\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Admin\\Index.cshtml.cs",
+              "ToolTip": "E:\\BAIST\\BAIS3230 - Software Engineering II Product Development and Release Concepts\\BAIS3130_Demonstration\\Pages\\Admin\\Index.cshtml.cs",
+              "RelativeToolTip": "Pages\\Admin\\Index.cshtml.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAgwCgAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-09T01:29:07.421Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\BAIST\\BAIS3230 - Software Engineering II Product Development and Release Concepts\\BAIS3130_Demonstration\\Pages\\Index.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Index.cshtml",
+              "ToolTip": "E:\\BAIST\\BAIS3230 - Software Engineering II Product Development and Release Concepts\\BAIS3130_Demonstration\\Pages\\Index.cshtml",
+              "RelativeToolTip": "Pages\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-12-08T22:19:14.534Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "User.cs",
+              "DocumentMoniker": "E:\\BAIST\\BAIS3230 - Software Engineering II Product Development and Release Concepts\\BAIS3130_Demonstration\\Domain\\User.cs",
+              "RelativeDocumentMoniker": "Domain\\User.cs",
+              "ToolTip": "E:\\BAIST\\BAIS3230 - Software Engineering II Product Development and Release Concepts\\BAIS3130_Demonstration\\Domain\\User.cs",
+              "RelativeToolTip": "Domain\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-08T20:59:05.34Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "BookTeeTime.cshtml.cs",
+              "DocumentMoniker": "E:\\BAIST\\BAIS3230 - Software Engineering II Product Development and Release Concepts\\BAIS3130_Demonstration\\Pages\\BookTeeTime.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\BookTeeTime.cshtml.cs",
+              "ToolTip": "E:\\BAIST\\BAIS3230 - Software Engineering II Product Development and Release Concepts\\BAIS3130_Demonstration\\Pages\\BookTeeTime.cshtml.cs",
+              "RelativeToolTip": "Pages\\BookTeeTime.cshtml.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAMwEIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-05T05:54:11.524Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "StandingTeeTime.cshtml",
+              "DocumentMoniker": "E:\\BAIST\\BAIS3230 - Software Engineering II Product Development and Release Concepts\\BAIS3130_Demonstration\\Pages\\StandingTeeTime.cshtml",
+              "RelativeDocumentMoniker": "Pages\\StandingTeeTime.cshtml",
+              "ToolTip": "E:\\BAIST\\BAIS3230 - Software Engineering II Product Development and Release Concepts\\BAIS3130_Demonstration\\Pages\\StandingTeeTime.cshtml",
+              "RelativeToolTip": "Pages\\StandingTeeTime.cshtml",
+              "ViewState": "AgIAAF0AAAAAAAAAAAAAAD0AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-12-05T04:48:27.291Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "ManageBookings.cshtml",
+              "DocumentMoniker": "E:\\BAIST\\BAIS3230 - Software Engineering II Product Development and Release Concepts\\BAIS3130_Demonstration\\Pages\\ManageBookings.cshtml",
+              "RelativeDocumentMoniker": "Pages\\ManageBookings.cshtml",
+              "ToolTip": "E:\\BAIST\\BAIS3230 - Software Engineering II Product Development and Release Concepts\\BAIS3130_Demonstration\\Pages\\ManageBookings.cshtml",
+              "RelativeToolTip": "Pages\\ManageBookings.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-12-05T05:53:44.06Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "CancelStandingTeeTimeRequest.cshtml.cs",
+              "DocumentMoniker": "E:\\BAIST\\BAIS3230 - Software Engineering II Product Development and Release Concepts\\BAIS3130_Demonstration\\Pages\\CancelStandingTeeTimeRequest.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\CancelStandingTeeTimeRequest.cshtml.cs",
+              "ToolTip": "E:\\BAIST\\BAIS3230 - Software Engineering II Product Development and Release Concepts\\BAIS3130_Demonstration\\Pages\\CancelStandingTeeTimeRequest.cshtml.cs",
+              "RelativeToolTip": "Pages\\CancelStandingTeeTimeRequest.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-24T22:09:39.377Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "ReviewMembershipApplication.cshtml.cs",
+              "DocumentMoniker": "E:\\BAIST\\BAIS3230 - Software Engineering II Product Development and Release Concepts\\BAIS3130_Demonstration\\Pages\\ReviewMembershipApplication.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\ReviewMembershipApplication.cshtml.cs",
+              "ToolTip": "E:\\BAIST\\BAIS3230 - Software Engineering II Product Development and Release Concepts\\BAIS3130_Demonstration\\Pages\\ReviewMembershipApplication.cshtml.cs",
+              "RelativeToolTip": "Pages\\ReviewMembershipApplication.cshtml.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAwwCAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-24T20:19:32.718Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "StandingTeeTimeRequest.cs",
+              "DocumentMoniker": "E:\\BAIST\\BAIS3230 - Software Engineering II Product Development and Release Concepts\\BAIS3130_Demonstration\\Domain\\StandingTeeTimeRequest.cs",
+              "RelativeDocumentMoniker": "Domain\\StandingTeeTimeRequest.cs",
+              "ToolTip": "E:\\BAIST\\BAIS3230 - Software Engineering II Product Development and Release Concepts\\BAIS3130_Demonstration\\Domain\\StandingTeeTimeRequest.cs",
+              "RelativeToolTip": "Domain\\StandingTeeTimeRequest.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAA6wBkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-05T05:16:47.982Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Register.cshtml.cs",
+              "DocumentMoniker": "E:\\BAIST\\BAIS3230 - Software Engineering II Product Development and Release Concepts\\BAIS3130_Demonstration\\Pages\\Register.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Register.cshtml.cs",
+              "ToolTip": "E:\\BAIST\\BAIS3230 - Software Engineering II Product Development and Release Concepts\\BAIS3130_Demonstration\\Pages\\Register.cshtml.cs",
+              "RelativeToolTip": "Pages\\Register.cshtml.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAD4vz0AAABbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-08T22:11:13.523Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "E:\\BAIST\\BAIS3230 - Software Engineering II Product Development and Release Concepts\\BAIS3130_Demonstration\\Pages\\Register.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Register.cshtml",
+              "ToolTip": "E:\\BAIST\\BAIS3230 - Software Engineering II Product Development and Release Concepts\\BAIS3130_Demonstration\\Pages\\Register.cshtml",
+              "RelativeToolTip": "Pages\\Register.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAABgAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-12-05T04:57:35.346Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Login.cshtml.cs",
+              "DocumentMoniker": "E:\\BAIST\\BAIS3230 - Software Engineering II Product Development and Release Concepts\\BAIS3130_Demonstration\\Pages\\Login.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Login.cshtml.cs",
+              "ToolTip": "E:\\BAIST\\BAIS3230 - Software Engineering II Product Development and Release Concepts\\BAIS3130_Demonstration\\Pages\\Login.cshtml.cs",
+              "RelativeToolTip": "Pages\\Login.cshtml.cs",
+              "ViewState": "AgIAADsAAAAAAAAAAAAswAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-24T21:36:28.265Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "SecurityManager.cs",
+              "DocumentMoniker": "E:\\BAIST\\BAIS3230 - Software Engineering II Product Development and Release Concepts\\BAIS3130_Demonstration\\Domain\\SecurityManager.cs",
+              "RelativeDocumentMoniker": "Domain\\SecurityManager.cs",
+              "ToolTip": "E:\\BAIST\\BAIS3230 - Software Engineering II Product Development and Release Concepts\\BAIS3130_Demonstration\\Domain\\SecurityManager.cs",
+              "RelativeToolTip": "Domain\\SecurityManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-08T22:13:16.251Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "RecordMembershipApplication.cshtml.cs",
+              "DocumentMoniker": "E:\\BAIST\\BAIS3230 - Software Engineering II Product Development and Release Concepts\\BAIS3130_Demonstration\\Pages\\RecordMembershipApplication.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\RecordMembershipApplication.cshtml.cs",
+              "ToolTip": "E:\\BAIST\\BAIS3230 - Software Engineering II Product Development and Release Concepts\\BAIS3130_Demonstration\\Pages\\RecordMembershipApplication.cshtml.cs",
+              "RelativeToolTip": "Pages\\RecordMembershipApplication.cshtml.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-24T19:31:00.1Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "ReviewMembershipApplications.cshtml.cs",
+              "DocumentMoniker": "E:\\BAIST\\BAIS3230 - Software Engineering II Product Development and Release Concepts\\BAIS3130_Demonstration\\Pages\\ReviewMembershipApplications.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\ReviewMembershipApplications.cshtml.cs",
+              "ToolTip": "E:\\BAIST\\BAIS3230 - Software Engineering II Product Development and Release Concepts\\BAIS3130_Demonstration\\Pages\\ReviewMembershipApplications.cshtml.cs",
+              "RelativeToolTip": "Pages\\ReviewMembershipApplications.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-24T20:17:21.076Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "RecordPlayerScore.cshtml.cs",
+              "DocumentMoniker": "E:\\BAIST\\BAIS3230 - Software Engineering II Product Development and Release Concepts\\BAIS3130_Demonstration\\Pages\\RecordPlayerScore.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\RecordPlayerScore.cshtml.cs",
+              "ToolTip": "E:\\BAIST\\BAIS3230 - Software Engineering II Product Development and Release Concepts\\BAIS3130_Demonstration\\Pages\\RecordPlayerScore.cshtml.cs",
+              "RelativeToolTip": "Pages\\RecordPlayerScore.cshtml.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwCQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-24T04:16:54.568Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "MembershipApplication.cs",
+              "DocumentMoniker": "E:\\BAIST\\BAIS3230 - Software Engineering II Product Development and Release Concepts\\BAIS3130_Demonstration\\Domain\\MembershipApplication.cs",
+              "RelativeDocumentMoniker": "Domain\\MembershipApplication.cs",
+              "ToolTip": "E:\\BAIST\\BAIS3230 - Software Engineering II Product Development and Release Concepts\\BAIS3130_Demonstration\\Domain\\MembershipApplication.cs",
+              "RelativeToolTip": "Domain\\MembershipApplication.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAA9wB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-24T19:26:01.568Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "Style.css",
+              "DocumentMoniker": "E:\\BAIST\\BAIS3230 - Software Engineering II Product Development and Release Concepts\\BAIS3130_Demonstration\\wwwroot\\css\\Style.css",
+              "RelativeDocumentMoniker": "wwwroot\\css\\Style.css",
+              "ToolTip": "E:\\BAIST\\BAIS3230 - Software Engineering II Product Development and Release Concepts\\BAIS3130_Demonstration\\wwwroot\\css\\Style.css",
+              "RelativeToolTip": "wwwroot\\css\\Style.css",
+              "ViewState": "AgIAAH8AAAAAAAAAAAAowG0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-03-24T03:52:08.948Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "StandingTeeTime.cshtml.cs",
+              "DocumentMoniker": "E:\\BAIST\\BAIS3230 - Software Engineering II Product Development and Release Concepts\\BAIS3130_Demonstration\\Pages\\StandingTeeTime.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\StandingTeeTime.cshtml.cs",
+              "ToolTip": "E:\\BAIST\\BAIS3230 - Software Engineering II Product Development and Release Concepts\\BAIS3130_Demonstration\\Pages\\StandingTeeTime.cshtml.cs",
+              "RelativeToolTip": "Pages\\StandingTeeTime.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-05T04:48:28.267Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "PlayerScore.cs",
+              "DocumentMoniker": "E:\\BAIST\\BAIS3230 - Software Engineering II Product Development and Release Concepts\\BAIS3130_Demonstration\\Domain\\PlayerScore.cs",
+              "RelativeDocumentMoniker": "Domain\\PlayerScore.cs",
+              "ToolTip": "E:\\BAIST\\BAIS3230 - Software Engineering II Product Development and Release Concepts\\BAIS3130_Demonstration\\Domain\\PlayerScore.cs",
+              "RelativeToolTip": "Domain\\PlayerScore.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-24T03:46:39.971Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "Reservation.cs",
+              "DocumentMoniker": "E:\\BAIST\\BAIS3230 - Software Engineering II Product Development and Release Concepts\\BAIS3130_Demonstration\\Domain\\Reservation.cs",
+              "RelativeDocumentMoniker": "Domain\\Reservation.cs",
+              "ToolTip": "E:\\BAIST\\BAIS3230 - Software Engineering II Product Development and Release Concepts\\BAIS3130_Demonstration\\Domain\\Reservation.cs",
+              "RelativeToolTip": "Domain\\Reservation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-06T04:42:55.597Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "ManageBookings.cshtml.cs",
+              "DocumentMoniker": "E:\\BAIST\\BAIS3230 - Software Engineering II Product Development and Release Concepts\\BAIS3130_Demonstration\\Pages\\ManageBookings.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\ManageBookings.cshtml.cs",
+              "ToolTip": "E:\\BAIST\\BAIS3230 - Software Engineering II Product Development and Release Concepts\\BAIS3130_Demonstration\\Pages\\ManageBookings.cshtml.cs",
+              "RelativeToolTip": "Pages\\ManageBookings.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-05T05:53:46.419Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "TimeSlot.cs",
+              "DocumentMoniker": "E:\\BAIST\\BAIS3230 - Software Engineering II Product Development and Release Concepts\\BAIS3130_Demonstration\\Domain\\TimeSlot.cs",
+              "RelativeDocumentMoniker": "Domain\\TimeSlot.cs",
+              "ToolTip": "E:\\BAIST\\BAIS3230 - Software Engineering II Product Development and Release Concepts\\BAIS3130_Demonstration\\Domain\\TimeSlot.cs",
+              "RelativeToolTip": "Domain\\TimeSlot.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-06T04:56:43.224Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+﻿@page
+@model BAIS3130_Demonstration.Pages.RecordMembershipApplicationModel
+@{
+    ViewData["Title"] = "Record Membership Application";
+}
+
+<h2>Record Membership Application</h2>
+
+@if (!string.IsNullOrEmpty(Model.ConfirmationMessage))
+{
+    <div class="confirmation-message">@Model.ConfirmationMessage</div>
+}
+
+<form method="post">
+    <div class="form-section">
+        <label asp-for="Application.FirstName"></label>
+        <input asp-for="Application.FirstName" />
+        <span asp-validation-for="Application.FirstName" class="text-danger"></span>
+
+        <label asp-for="Application.LastName"></label>
+        <input asp-for="Application.LastName" />
+        <span asp-validation-for="Application.LastName" class="text-danger"></span>
+
+        <label asp-for="Application.DateOfBirth"></label>
+        <input asp-for="Application.DateOfBirth" type="date" />
+        <span asp-validation-for="Application.DateOfBirth" class="text-danger"></span>
+
+        <label asp-for="Application.PhoneNumber"></label>
+        <input asp-for="Application.PhoneNumber" />
+        <span asp-validation-for="Application.PhoneNumber" class="text-danger"></span>
+
+        <label asp-for="Application.Email"></label>
+        <input asp-for="Application.Email" type="email" />
+        <span asp-validation-for="Application.Email" class="text-danger"></span>
+
+        <label asp-for="Application.Address"></label>
+        <input asp-for="Application.Address" />
+        <span asp-validation-for="Application.Address" class="text-danger"></span>
+
+        <label asp-for="Application.PostalCode"></label>
+        <input asp-for="Application.PostalCode" />
+        <span asp-validation-for="Application.PostalCode" class="text-danger"></span>
+
+        <label asp-for="Application.Occupation"></label>
+        <input asp-for="Application.Occupation" />
+        <span asp-validation-for="Application.Occupation" class="text-danger"></span>
+
+        <label asp-for="Application.ApplicationType"></label>
+        <select asp-for="Application.ApplicationType">
+            <option value="">-- Select --</option>
+            <option>Shareholder</option>
+            <option>Associate</option>
+        </select>
+        <span asp-validation-for="Application.ApplicationType" class="text-danger"></span>
+    </div>
+
+    <h3>Sponsor Information</h3>
+    <div class="form-section">
+        <label asp-for="Application.Sponsor1Name"></label>
+        <input asp-for="Application.Sponsor1Name" />
+        <span asp-validation-for="Application.Sponsor1Name" class="text-danger"></span>
+
+        <label asp-for="Application.Sponsor1SignatureDate"></label>
+        <input asp-for="Application.Sponsor1SignatureDate" type="date" />
+        <span asp-validation-for="Application.Sponsor1SignatureDate" class="text-danger"></span>
+
+        <label asp-for="Application.Sponsor2Name"></label>
+        <input asp-for="Application.Sponsor2Name" />
+        <span asp-validation-for="Application.Sponsor2Name" class="text-danger"></span>
+
+        <label asp-for="Application.Sponsor2SignatureDate"></label>
+        <input asp-for="Application.Sponsor2SignatureDate" type="date" />
+        <span asp-validation-for="Application.Sponsor2SignatureDate" class="text-danger"></span>
+    </div>
+
+    <button type="submit">Submit Application</button>
+</form>
+
+@section scriptContent {
+    <partial name="_ValidationScriptsPartial" />
+
+    <style>
+        form .form-section {
+            margin-bottom: 20px;
+        }
+
+        form label {
+            display: block;
+            font-weight: bold;
+            margin-top: 10px;
+            color: #333;
+        }
+
+        form input[type="text"],
+        form input[type="email"],
+        form input[type="date"],
+        form input[type="tel"],
+        form select {
+            padding: 6px;
+            width: 100%;
+            max-width: 400px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            margin-top: 4px;
+            margin-bottom: 10px;
+            box-sizing: border-box;
+        }
+
+        h3 {
+            color: #005f73;
+            font-size: 1.1em;
+            margin-top: 30px;
+        }
+
+        form button[type="submit"] {
+            margin-top: 15px;
+            padding: 10px 25px;
+            background-color: #0a9396;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+            form button[type="submit"]:hover {
+                background-color: #007f7c;
+            }
+
+    </style>
+}

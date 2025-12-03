@@ -1,0 +1,184 @@
+﻿@page
+@{
+    bool isEditable = Model.Application.Status == "Pending";
+}
+@model BAIS3130_Demonstration.Pages.ReviewMembershipApplicationModel
+@{
+    ViewData["Title"] = "Review Application";
+}
+
+<h2>Review Membership Application</h2>
+
+@if (!string.IsNullOrEmpty(Model.ConfirmationMessage))
+{
+    <div class="confirmation-message">@Model.ConfirmationMessage</div>
+}
+
+<form method="post" class="review-section">
+    <div class="form-section">
+        <input type="hidden" asp-for="Application.ApplicationID" />
+
+        <label>Applicant Name:</label>
+        <p>@Model.Application.FirstName @Model.Application.LastName</p>
+
+        <label>Date of Birth:</label>
+        <p>@Model.Application.DateOfBirth.ToShortDateString()</p>
+
+        <label>Phone Number:</label>
+        <p>@Model.Application.PhoneNumber</p>
+
+        <label>Email:</label>
+        <p>@Model.Application.Email</p>
+
+        <label>Address:</label>
+        <p>@Model.Application.Address, @Model.Application.PostalCode</p>
+
+        <label>Occupation:</label>
+        <p>@Model.Application.Occupation</p>
+
+        <label>Application Type:</label>
+        <p>@Model.Application.ApplicationType</p>
+
+        <h3>Sponsors</h3>
+        <label>Sponsor 1:</label>
+        <p>@Model.Application.Sponsor1Name (@Model.Application.Sponsor1SignatureDate.ToShortDateString())</p>
+
+        <label>Sponsor 2:</label>
+        <p>@Model.Application.Sponsor2Name (@Model.Application.Sponsor2SignatureDate.ToShortDateString())</p>
+
+        <h3>Review Decision</h3>
+
+        <label asp-for="Application.Status"></label>
+        @if (isEditable)
+        {
+            <select asp-for="Application.Status">
+                <option>Pending</option>
+                <option>Accepted</option>
+                <option>Denied</option>
+            </select>
+        }
+        else
+        {
+            <p>@Model.Application.Status</p>
+        }
+
+
+        <label asp-for="Application.StatusComment"></label>
+        @if (isEditable)
+        {
+            <textarea asp-for="Application.StatusComment" rows="3"></textarea>
+        }
+        else
+        {
+            <p>@Model.Application.StatusComment</p>
+        }
+
+
+        @if (isEditable)
+        {
+            <div class="form-check-inline">
+                <input asp-for="Application.Approved" type="checkbox" />
+                <label asp-for="Application.Approved">Approved</label>
+            </div>
+        }
+        else
+        {
+            <p><strong>Approved:</strong> @(Model.Application.Approved ? "Yes" : "No")</p>
+        }
+
+
+        @if (isEditable)
+        {
+            <button type="submit">Save</button>
+        }
+
+        <a asp-page="ReviewMembershipApplications" class="button-secondary">Cancel</a>
+    </div>
+</form>
+
+@section scriptContent {
+    <partial name="_ValidationScriptsPartial" />
+    <style>
+        /* Section for review details */
+        .review-section {
+            background-color: #fdfdfd;
+            padding: 20px;
+            margin-top: 20px;
+            border-radius: 8px;
+            border: 1px solid #ddd;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+            .review-section h3 {
+                margin-top: 30px;
+                margin-bottom: 10px;
+                color: #005f73;
+                font-size: 1.1em;
+            }
+
+            .review-section label {
+                font-weight: bold;
+                display: block;
+                margin-top: 15px;
+                color: #333;
+            }
+
+            .review-section p {
+                background-color: #f4f4f4;
+                padding: 8px 10px;
+                border-radius: 4px;
+                border: 1px solid #ccc;
+                margin-top: 5px;
+            }
+
+            .review-section select,
+            .review-section textarea {
+                width: 100%;
+                max-width: 500px;
+                padding: 8px;
+                margin-top: 5px;
+                border: 1px solid #ccc;
+                border-radius: 4px;
+            }
+
+            .review-section .form-check-inline {
+                display: flex;
+                align-items: center;
+                margin-top: 15px;
+                gap: 8px;
+            }
+
+            .review-section button,
+            .review-section .button-secondary {
+                margin-top: 20px;
+                padding: 10px 20px;
+                font-weight: bold;
+                border: none;
+                border-radius: 5px;
+                cursor: pointer;
+            }
+
+            .review-section button {
+                background-color: #0a9396;
+                color: white;
+            }
+
+                .review-section button:hover {
+                    background-color: #007f7c;
+                }
+
+            .review-section .button-secondary {
+                background-color: #ccc;
+                color: #000;
+                text-decoration: none;
+                margin-left: 10px;
+            }
+
+                .review-section .button-secondary:hover {
+                    background-color: #bbb;
+                }
+
+    </style>
+}

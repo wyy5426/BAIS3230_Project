@@ -1,0 +1,33 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\nomoo\\OneDrive\\Onedrive\\BAIST\\BAIS3230 - Software Engineering II Product Development and Release Concepts\\BAIS3130_Demonstration\\wwwroot\\css\\Style.css",
+      "PackagePath": "staticwebassets\\css\\Style.css"
+    },
+    {
+      "Id": "C:\\Users\\nomoo\\OneDrive\\Onedrive\\BAIST\\BAIS3230 - Software Engineering II Product Development and Release Concepts\\BAIS3130_Demonstration\\wwwroot\\images\\logo.png",
+      "PackagePath": "staticwebassets\\images\\logo.png"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.BAIS3130_Demonstration.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.BAIS3130_Demonstration.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.BAIS3130_Demonstration.props",
+      "PackagePath": "build\\BAIS3130_Demonstration.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.BAIS3130_Demonstration.props",
+      "PackagePath": "buildMultiTargeting\\BAIS3130_Demonstration.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.BAIS3130_Demonstration.props",
+      "PackagePath": "buildTransitive\\BAIS3130_Demonstration.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

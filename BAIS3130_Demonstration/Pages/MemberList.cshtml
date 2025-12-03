@@ -1,0 +1,74 @@
+﻿@page
+
+@model BAIS3130_Demonstration.Pages.MemberListModel
+@{
+    ViewData["Title"] = "Member List";
+}
+
+<h2>Member List</h2>
+
+@if (Model.Members != null && Model.Members.Any())
+{
+    <table class="member-table">
+        <thead>
+            <tr>
+                <th>First Name</th>
+                <th>Last Name</th>
+                <th>Membership Type</th>
+                <th>Membership Status</th>
+                <th>Date of Birth</th>
+                <th>Phone Number</th>
+                <th>Email</th>
+                <th>Address</th>
+                <th>Sponsor 1 ID</th>
+                <th>Sponsor 2 ID</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var member in Model.Members)
+            {
+                <tr>
+                    <td>@member.FirstName</td>
+                    <td>@member.LastName</td>
+                    <td>@member.MembershipType</td>
+                    <td>@member.MembershipStatus</td>
+                    <td>@member.DateOfBirth?.ToShortDateString()</td>
+                    <td>@member.PhoneNumber</td>
+                    <td>@member.Email</td>
+                    <td>@member.Address</td>
+                    <td>@member.Sponsor1ID</td>
+                    <td>@member.Sponsor2ID</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
+else
+{
+    <p>No members found.</p>
+}
+
+@section scriptContent {
+    <style>
+        .member-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+            font-size: 0.95em;
+            background-color: #fff;
+            box-shadow: 0 0 6px rgba(0, 0, 0, 0.05);
+        }
+
+            .member-table th,
+            .member-table td {
+                border: 1px solid #ccc;
+                padding: 10px;
+                text-align: center;
+            }
+
+            .member-table th {
+                background-color: #005f73;
+                color: white;
+            }
+    </style>
+}

@@ -1,0 +1,101 @@
+﻿@page
+@model BAIS3130_Demonstration.Pages.CancelStandingTeeTimeRequestModel
+@{
+    ViewData["Title"] = "Cancel Standing Tee Time Request";
+}
+
+<h2>My Standing Tee Time Request</h2>
+@if (Model.StandingRequest != null)
+{
+    <div class="review-section">
+        <p><strong>Shareholder:</strong> @Model.StandingRequest.ShareHolderName</p>
+        <p><strong>Requested Day:</strong> @Model.StandingRequest.RequestedDayOfWeek</p>
+        <p><strong>Requested Time:</strong> @Model.StandingRequest.RequestedTeeTime</p>
+        <p><strong>Start Date:</strong> @Model.StandingRequest.RequestedStartDate.ToShortDateString()</p>
+        <p><strong>End Date:</strong> @Model.StandingRequest.RequestedEndDate.ToShortDateString()</p>
+
+        <h4>Foursome</h4>
+        <ul>
+            <li>@Model.StandingRequest.MemberNumber1 - @Model.StandingRequest.MemberName1</li>
+            <li>@Model.StandingRequest.MemberNumber2 - @Model.StandingRequest.MemberName2</li>
+            <li>@Model.StandingRequest.MemberNumber3 - @Model.StandingRequest.MemberName3</li>
+        </ul>
+
+        <form method="post">
+            <button type="submit" class="btn-cancel">Cancel Request</button>
+        </form>
+    </div>
+}
+else
+{
+    <p>You do not have any active standing tee time requests.</p>
+    <a asp-page="/StandingTeeTime">Book Standing Tee Time</a>
+}
+
+@if (!string.IsNullOrEmpty(Model.ConfirmationMessage))
+{
+    <div class="confirmation-message">@Model.ConfirmationMessage</div>
+}
+@section scriptContent {
+    <style>
+        /* Cancel Standing Tee Time Styling */
+        .review-section {
+            background-color: #fdfdfd;
+            padding: 25px;
+            margin-top: 20px;
+            border-radius: 8px;
+            border: 1px solid #ddd;
+            max-width: 750px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+            .review-section p,
+            .review-section li {
+                margin: 8px 0;
+                font-size: 0.95em;
+                color: #333;
+            }
+
+            .review-section h4 {
+                margin-top: 20px;
+                color: #005f73;
+                font-size: 1.1em;
+                border-bottom: 1px solid #ccc;
+                padding-bottom: 4px;
+            }
+
+            .review-section ul {
+                padding-left: 20px;
+            }
+
+        .btn-cancel {
+            margin-top: 20px;
+            background-color: #ae2012;
+            color: white;
+            font-weight: bold;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: background-color 0.2s;
+        }
+
+            .btn-cancel:hover {
+                background-color: #9b1d0f;
+            }
+
+        .confirmation-message {
+            margin: 20px auto;
+            max-width: 700px;
+            background-color: #fef3c7;
+            color: #92400e;
+            border: 1px solid #fcd34d;
+            padding: 12px;
+            border-radius: 6px;
+            font-weight: bold;
+            text-align: center;
+        }
+
+    </style>
+}

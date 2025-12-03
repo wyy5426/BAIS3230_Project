@@ -1,0 +1,88 @@
+﻿@page
+@model BAIS3130_Demonstration.Pages.ViewScoresModel
+@{
+    ViewData["Title"] = "View Scores";
+}
+
+<h2>Handicap Calculation</h2>
+
+@if (Model.ScoreDifferentials.Any())
+{
+    <table class="review-table">
+        <thead>
+            <tr>
+                <th>Date</th>
+                <th>Course</th>
+                <th>Gross Score</th>
+                <th>Course Rating</th>
+                <th>Slope Rating</th>
+                <th>Score Differential</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var round in Model.ScoreDifferentials)
+            {
+                <tr>
+                    <td>@round.DatePlayed.ToShortDateString()</td>
+                    <td>@round.GolfCourse</td>
+                    <td>@round.TotalScore</td>
+                    <td>@round.CourseRating</td>
+                    <td>@round.SlopeRating</td>
+                    <td>@round.ScoreDifferential.ToString("0.0")</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+
+    <p><strong>Handicap Index:</strong> @Model.HandicapIndex?.ToString("0.0")</p>
+}
+else
+{
+    <p>No scores found for calculation.</p>
+}
+
+@section scriptContent {
+    <style>
+        .review-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+            background-color: #fefefe;
+            font-size: 0.95em;
+            box-shadow: 0 0 6px rgba(0, 0, 0, 0.05);
+        }
+
+            .review-table th,
+            .review-table td {
+                border: 1px solid #ccc;
+                padding: 10px 12px;
+                text-align: center;
+            }
+
+            .review-table th {
+                background-color: #005f73;
+                color: white;
+                font-weight: bold;
+            }
+
+            .review-table td {
+                color: #333;
+            }
+
+        h2 {
+            color: #005f73;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        p strong {
+            color: #0a9396;
+        }
+
+        p {
+            font-size: 1.05em;
+            text-align: center;
+            margin-top: 20px;
+        }
+    </style>
+}

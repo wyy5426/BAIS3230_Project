@@ -1,0 +1,70 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>@ViewData["Title"]</title>
+    <link rel="stylesheet" href="~/css/Style.css" />
+    @RenderSection("scriptContent", required: false)
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <img src="~/images/logo.png" alt="Logo" class="logo" />
+            <h1>BAIS3130 Club BAIST</h1>
+        </div>
+    </header>
+    <nav class="navbar">
+        <ul>
+            <li><a asp-page="/Index">Home</a></li>
+            <li><a asp-page="/BookTeeTime">Tee Time</a></li>
+            @if (User.IsInRole("ShareHolder") || User.IsInRole("Associate") || User.IsInRole("ShareholderSpouse") || User.IsInRole("AssociateSpouse") || User.IsInRole("PeeWee") || User.IsInRole("Junior") || User.IsInRole("Intermediate"))
+            {
+                <li><a asp-page="/ManageTeeTime">Manage Bookings</a></li>
+                <li><a asp-page="/RecordPlayerScore">Record Your Score</a></li>
+                <li><a asp-page="/ViewScores">View Your Score</a></li>
+            }
+            @if (User.IsInRole("MembershipCommittee"))
+            {
+                <li><a asp-page="/RecordMembershipApplication">Record MembershipApplication</a></li>
+                <li><a asp-page="/ReviewMembershipApplications">Review MembershipApplication</a></li>
+            }
+            @if (User.IsInRole("Clerk"))
+            {
+                <li><a asp-page="/MemberList">View Member Account</a></li>
+            }
+            @if (User.IsInRole("ShareHolder"))
+            {
+                <li><a asp-page="/CancelStandingTeeTimeRequest">My Standing Tee Time</a></li>
+            }
+            @if (User.Identity.IsAuthenticated)
+            {
+                <li class="nav-item" style="margin-left:auto">
+                    <a class="nav-link text-dark" asp-page="/Admin/Index">@User.Identity.Name</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link text-dark" asp-page="/Admin/Logout">Logout</a>
+                </li>
+            }
+            else
+            {
+                <li class="nav-item" style="margin-left:auto">
+                    <a class="nav-link text-dark" asp-page="/Login">Login</a>
+                </li>
+            }
+        </ul>
+    </nav>
+    <main class="main">
+        @RenderBody()
+    </main>
+    <footer>
+        <div class="footer-content">
+            <p>&copy; @DateTime.Now.Year Club-BAIST. All rights reserved.</p>
+            <p>
+                <a href="#">Contact Us</a> |
+                <a href="#">Privacy Policy</a> |
+                <a href="#">Terms of Service</a>
+            </p>
+        </div>
+    </footer>
+</body>
+</html>

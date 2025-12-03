@@ -1,0 +1,243 @@
+﻿@page
+@model BAIS3130_Demonstration.Pages.BookTeeTimeModel
+@{
+    ViewData["Title"] = "BookTeeTime";
+}
+<div id="result-message" class="result-message">
+    @if (Model.message != null)
+    {
+        @Model.message
+    }
+</div>
+<section class="tee-sheet">
+    <form method="post">
+        <div class="date-info">
+            <label for="date">Date:</label>
+            <input type="date"
+                   id="SelectedDate"
+                   name="SelectedDate"
+                   onchange="updateDayOfWeek(); this.form.submit();"
+                   value="@(Model.SelectedDate == DateTime.MinValue ? DateTime.Today.ToString("yyyy-MM-dd") : Model.SelectedDate.ToString("yyyy-MM-dd"))"
+                   min="@DateTime.Today">
+            <label for="day-of-week">Day of Week:</label>
+            <input type="text" id="day-of-week" name="day-of-week" value="@Model.SelectedDate.DayOfWeek" readonly>
+        </div>
+        <div class="tee-sheet-container">
+            <table class="tee-sheet-table">
+                <thead>
+                    <tr>
+                        <th>Start Time</th>
+                        <th>MemberName</th>
+                        <th># of Players</th>
+                        <th># of Carts</th>
+                        <th>End Time</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody id="tee-times-body">
+                    @for (int i = 0; i < Model.TimeSlots.Count; i++)
+                    {
+                        var timeSlot = Model.TimeSlots[i];
+                        <tr>
+                            <td>
+                                @timeSlot.Time
+                                <input type="hidden" name="RowStartTime_@i" value="@timeSlot.Time" />
+                            </td>
+                            <td>
+                                @Html.Raw(
+                                         Model.TimeSlotMemberNames.ContainsKey(timeSlot.TimeSlotID)
+                                         ? Model.TimeSlotMemberNames[timeSlot.TimeSlotID]
+                                         : ""
+                                         )
+                            </td>
+                            <td>
+                                @if (Model.TimeSlotPlayersCount.ContainsKey(timeSlot.TimeSlotID) && Model.TimeSlotPlayersCount[timeSlot.TimeSlotID] > 0)
+                                {
+                                    <input type="number" name="RowPlayers_@i" value="@Model.TimeSlotPlayersCount[timeSlot.TimeSlotID]" min="1" max="4" required />
+                                    
+                                }
+                                else
+                                {
+                                    <input type="number" name="RowPlayers_@i" value="1" min="1" max="4" required />
+                                }
+                            </td>
+                            <td>
+                                @if (Model.TimeSlotCartsCount.ContainsKey(timeSlot.TimeSlotID) && Model.TimeSlotCartsCount[timeSlot.TimeSlotID] > 0)
+                                {
+
+                                    <input type="number" name="RowCarts_@i" value="@Model.TimeSlotCartsCount[timeSlot.TimeSlotID]" min="0" required />
+                                }
+                                else
+                                {
+                                    <input type="number" name="RowCarts_@i" value="1" min="0" required />
+                                }
+                            </td>
+
+                            <td>
+                                <select name="RowEndTime_@i">
+                                    @for (int j = i + 1; j < Model.TimeSlots.Count; j++)
+                                    {
+                                        <option value="@Model.TimeSlots[j].Time">@Model.TimeSlots[j].Time</option>
+                                    }
+                                </select>
+                            </td>
+                            @if(User.IsInRole("Copper"))
+                            {
+                                <td>
+                                    <button type="submit" name="BookRow" value="@i" disabled>Book</button>
+                                </td>
+                            }
+                            else
+                            {
+                                @if (i >= 64 && i <= 84)
+                                {
+                                    if (User.IsInRole("ShareHolder") || User.IsInRole("Associate"))
+                                    {
+                                        <td>
+                                            <button type="submit" name="BookRow" value="@i"
+                                            @(Model.TimeSlotPlayersCount.ContainsKey(timeSlot.TimeSlotID) && Model.TimeSlotPlayersCount[timeSlot.TimeSlotID] >= 4
+                                                ? "disabled" : "")>
+                                                @(Model.TimeSlotPlayersCount.ContainsKey(timeSlot.TimeSlotID) && Model.TimeSlotPlayersCount[timeSlot.TimeSlotID] >= 4
+                                                    ? "Full" : "Book")
+                                            </button>
+                                        </td>
+
+
+                                    }
+                                    else
+                                    {
+                                        <td>
+                                            <button type="submit" name="BookRow" value="@i" disabled>Book</button>
+                                        </td>
+                                    }
+                                }
+                                else if (i >= 85 && i <= 88)
+                                {
+                                    if (User.IsInRole("ShareHolder") || User.IsInRole("Associate") || User.IsInRole("ShareHolderSpouse") || User.IsInRole("AssociateSpouse"))
+                                    {
+                                        <td>
+                                            <button type="submit" name="BookRow" value="@i"
+                                            @(Model.TimeSlotPlayersCount.ContainsKey(timeSlot.TimeSlotID) && Model.TimeSlotPlayersCount[timeSlot.TimeSlotID] >= 4
+                                                ? "disabled" : "")>
+                                                @(Model.TimeSlotPlayersCount.ContainsKey(timeSlot.TimeSlotID) && Model.TimeSlotPlayersCount[timeSlot.TimeSlotID] >= 4
+                                                    ? "Full" : "Book")
+                                            </button>
+                                        </td>
+
+
+                                    }
+                                    else
+                                    {
+                                        <td>
+                                            <button type="submit" name="BookRow" value="@i" disabled>Book</button>
+                                        </td>
+                                    }
+                                }
+                                else
+                                {
+                                    <td>
+                                        <button type="submit" name="BookRow" value="@i"
+                                        @(Model.TimeSlotPlayersCount.ContainsKey(timeSlot.TimeSlotID) && Model.TimeSlotPlayersCount[timeSlot.TimeSlotID] >= 4
+                                            ? "disabled" : "")>
+                                            @(Model.TimeSlotPlayersCount.ContainsKey(timeSlot.TimeSlotID) && Model.TimeSlotPlayersCount[timeSlot.TimeSlotID] >= 4
+                                                ? "Full" : "Book")
+                                        </button>
+                                    </td>
+
+
+                                }
+                            }
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    </form>
+</section>
+
+@section scriptContent {
+    <style>
+        .date-info {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+
+            .date-info label {
+                font-weight: bold;
+                color: #005f73;
+            }
+
+        .tee-sheet-container {
+            position: relative;
+        }
+
+        .tee-sheet-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+
+            .tee-sheet-table thead {
+                position: sticky;
+                top: 0;
+                z-index: 100;
+                background-color: white;
+            }
+
+            .tee-sheet-table th, .tee-sheet-table td {
+                border: 1px solid #ddd;
+                padding: 10px;
+                text-align: center;
+            }
+
+            .tee-sheet-table th {
+                background-color: #0a9396;
+                color: white;
+            }
+
+            .tee-sheet-table tbody tr:nth-child(even) {
+                background-color: #f9f9f9;
+            }
+
+            .tee-sheet-table input[type="text"],
+            .tee-sheet-table input[type="number"],
+            .tee-sheet-table input[type="tel"] {
+                width: 90%;
+                padding: 5px;
+                border: 1px solid #ccc;
+                border-radius: 4px;
+            }
+
+        footer {
+            background-color: #005f73;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            margin-top: auto;
+        }
+
+        .footer-content p {
+            margin: 0;
+            font-size: 0.9em;
+        }
+
+        .result-message {
+            color: darkred;
+            text-align: center;
+        }
+    </style>
+
+    <script>
+        function updateDayOfWeek() {
+            var dateElement = document.getElementById("SelectedDate");
+            var dayOfWeekElement = document.getElementById("day-of-week");
+            if (dateElement && dayOfWeekElement) {
+                var date = new Date(dateElement.value + "T00:00:00Z");
+                var options = { weekday: 'long', timeZone: 'UTC' };
+                dayOfWeekElement.value = date.toLocaleDateString('en-US', options);
+            }
+        }
+    </script>
+}

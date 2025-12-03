@@ -1,0 +1,125 @@
+﻿@page
+@model BAIS3130_Demonstration.Pages.ManageTeeTimeModel
+@{
+    ViewData["Title"] = "Manage Tee Time";
+}
+
+<h2>Manage Your Tee Time Bookings</h2>
+
+@if (Model.Reservations.Any())
+{
+    <form method="post">
+        <table class="tee-sheet-table">
+            <thead>
+                <tr>
+                    <th>Date</th>
+                    <th>Start Time</th>
+                    <th>End Time</th>
+                    <th># of Players</th>
+                    <th># of Carts</th>
+                    <th>Check-In</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+            @for (int i = 0; i < Model.Reservations.Count; i++)
+            {
+                var r = Model.Reservations[i];
+                <tr>
+                    <input type="hidden" name="Reservations[@i].MemberID" value="@r.MemberID" />
+                    <input type="hidden" name="Reservations[@i].ReservationID" value="@r.ReservationID" />
+                    <input type="hidden" name="Reservations[@i].Date" value="@r.Date.ToString("yyyy-MM-dd")" />
+                    <input type="hidden" name="Reservations[@i].CheckIn" value="@r.CheckIn" />
+
+
+                    <td>@r.Date.ToShortDateString()</td>
+
+                    <td>
+                        <select name="Reservations[@i].StartTimeSlotID">
+                            @foreach (var slot in Model.TimeSlots)
+                            {
+                                <option value="@slot.TimeSlotID" selected="@(slot.TimeSlotID == r.StartTimeSlotID)">
+                                    @slot.Time
+                                </option>
+                            }
+                        </select>
+                    </td>
+                    <td>
+                        <select name="Reservations[@i].EndTimeSlotID">
+                            @foreach (var slot in Model.TimeSlots.Where(s => s.TimeSlotID > r.StartTimeSlotID))
+                            {
+                                <option value="@slot.TimeSlotID" selected="@(slot.TimeSlotID == r.EndTimeSlotID)">
+                                    @slot.Time
+                                </option>
+                            }
+                        </select>
+                    </td>
+
+                    <td>
+                        <input type="number" name="Reservations[@i].NumberOfPlayers" value="@r.NumberOfPlayers" min="1" max="4" />
+                    </td>
+                    <td>
+                        <input type="number" name="Reservations[@i].NumberOfCarts" value="@r.NumberOfCarts" min="0" />
+                    </td>
+                        <td>
+                            @if (r.CheckIn)
+                            {
+                                <button disabled>Checked In</button>
+                            }
+                            else
+                            {
+                                <button type="submit" name="CheckInIndex" value="@i">Check In</button>
+                            }
+                        </td>
+                        <td>
+                            <button type="submit" name="UpdateIndex" value="@i" @(r.CheckIn ? "disabled" : "")>Update</button>
+                            <button type="submit" name="CancelIndex" value="@i" @(r.CheckIn ? "disabled" : "")>Cancel</button>
+                        </td>
+
+                </tr>
+            }
+            </tbody>
+        </table>
+    </form>
+}
+else
+{
+    <p>You have no upcoming bookings.</p>
+}
+
+@section scriptContent {
+    <style>
+        h2 {
+            color: #005f73;
+            margin-bottom: 20px;
+        }
+
+        .tee-sheet-table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        .tee-sheet-table th,
+        .tee-sheet-table td {
+            border: 1px solid #ccc;
+            padding: 10px;
+            text-align: center;
+        }
+
+        .tee-sheet-table th {
+            background-color: #0a9396;
+            color: white;
+        }
+
+        .tee-sheet-table input,
+        .tee-sheet-table select {
+            width: 90%;
+            padding: 4px;
+        }
+
+        button {
+            padding: 6px 12px;
+            margin: 0 2px;
+        }
+    </style>
+}
